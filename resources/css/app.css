@@ -1,0 +1,39 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source "../**/*.blade.php";
+@source "../**/*.js";
+@source "../**/*.vue";
+
+@theme {
+    --font-sans: 'Inter', 'Roboto', ui-sans-serif, system-ui, sans-serif;
+
+    /* TradingView Theme Colors */
+    --color-tv-bg: #131722;
+    --color-tv-panel: #1E222D;
+    --color-tv-border: #2A2E39;
+    --color-tv-text: #D1D4DC;
+    --color-tv-text-muted: #787B86;
+    --color-tv-bull: #26A69A;
+    --color-tv-bear: #EF5350;
+    --color-tv-accent: #2962FF;
+
+    /* Degen Theme Colors */
+    --color-degen-panel: #1E222D;
+    --color-degen-card: #1E222D;
+    --color-degen-yes: #26A69A;
+    --color-degen-no: #EF5350;
+    --color-degen-bull: #26A69A;
+    --color-degen-bear: #EF5350;
+    --color-degen-bg: #131722;
+    --color-degen-text: #D1D4DC;
+    --color-degen-text-muted: #787B86;
+    --color-degen-border: #2A2E39;
+    --color-degen-accent: #2962FF;
+}
+
+body {
+    background-color: var(--color-tv-bg);
+    color: var(--color-tv-text);
+}
