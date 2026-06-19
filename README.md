@@ -11,13 +11,34 @@
 ## 📑 Daftar Isi
 
 1. [Fitur Utama](#-fitur-utama)
-2. [Mekanika Sistem (Cara Kerja)](#-mekanika-sistem-cara-kerja)
-3. [Arsitektur & Tech Stack](#-arsitektur--tech-stack)
-4. [Struktur Database](#-struktur-database)
-5. [Kerangka Kepatuhan Hukum (Legal Compliance)](#-kerangka-kepatuhan-hukum-legal-compliance)
-6. [Instalasi & Setup Lokal](#-instalasi--setup-lokal)
-7. [Struktur Folder Penting](#-struktur-folder-penting)
-8. [Roadmap Pengembangan](#-roadmap-pengembangan)
+2. [Tangkapan Layar (Screenshots)](#-tangkapan-layar-screenshots)
+3. [Mekanika Sistem (Cara Kerja)](#-mekanika-sistem-cara-kerja)
+4. [Arsitektur & Tech Stack](#-arsitektur--tech-stack)
+5. [Struktur Database](#-struktur-database)
+6. [Kerangka Kepatuhan Hukum (Legal Compliance)](#-kerangka-kepatuhan-hukum-legal-compliance)
+7. [Instalasi & Setup Lokal](#-instalasi--setup-lokal)
+8. [Struktur Folder Penting](#-struktur-folder-penting)
+9. [Roadmap Pengembangan](#-roadmap-pengembangan)
+
+---
+
+## 📸 Tangkapan Layar (Screenshots)
+
+### Dasbor Utama & Ringkasan Pasar
+![Dashboard Utama](docs/images/dashboard-1.png)
+*Tampilan Dashboard dengan grafik performa Index TarungIsu dan deretan volume pasar tertinggi.*
+
+### Pasar Aktif (Active Markets)
+![Daftar Pasar](docs/images/dashboard-2.png)
+*Daftar pasar-pasar aktif dengan tampilan kartu bergaya terminal Degen/Crypto.*
+
+### Ruang Perdagangan (Trading Room) & Trollbox
+![Trading Room](docs/images/trading-room.png)
+*Ruang transaksi tempat pengguna melihat sentimen grafik (YES/NO) dan berinteraksi di Trollbox chat.*
+
+### Papan Peringkat (Leaderboard)
+![Leaderboard](docs/images/leaderboard.png)
+*Menampilkan perolehan tertinggi dari Top Gainers / King of Vibes.*
 
 ---
 
